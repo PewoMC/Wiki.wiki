@@ -1,1 +1,1 @@
-[mapa](mapa.pewomc.pl)
+[mapa](https://mapa.pewomc.pl)
